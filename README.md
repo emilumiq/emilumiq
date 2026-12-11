@@ -1,4 +1,4 @@
-# Hi, I'm Emily 🌺🐚
+# Hi, I'm emily 🌸🐚
 
 🌐 [emilumiq.github.io](https://emilumiq.github.io)
 
